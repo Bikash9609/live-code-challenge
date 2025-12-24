@@ -1,0 +1,10 @@
+{
+  "name": "mrcb",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "pnpm --parallel --filter @mrcb/backend run watch & pnpm --parallel --filter @mrcb/backend run dev & pnpm --parallel --filter @mrcb/client run dev"
+  }
+}
